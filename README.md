@@ -1,7 +1,5 @@
 # Student Mental Health Dashboard
 
-![Student Mental Health Dashboard](Screenshot%202026-12-24%20164104.png)
-
 A Power BI dashboard analyzing mental health patterns among 15,705 students by gender and grade level.
 
 ## Key Insights
