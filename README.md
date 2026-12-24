@@ -1,7 +1,7 @@
 # Student Mental Health Dashboard
 
 A Power BI dashboard analyzing mental health patterns among 15,705 students by gender and grade level.
-![Student Mental Health Dashboard](Dashboard.png)
+
 
 ## Key Insights
 - "Sometimes" was the most common mental health response
